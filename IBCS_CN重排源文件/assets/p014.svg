@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="595.32" height="841.92" viewBox="0 0 595.32 841.92">
+<defs>
+<clipPath id="clip_1">
+<path transform="matrix(1,0,0,-1,0,841.92)" d="M.000008871 0H595.32V841.92H.000008871Z" clip-rule="evenodd"/>
+</clipPath>
+<path id="font_2_1" d=""/>
+<clipPath id="clip_3">
+<path transform="matrix(1,0,0,-1,0,841.92)" d="M.000008871 0H595.32V841.92H.000008871Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_4">
+<path transform="matrix(1,0,0,-1,0,841.92)" d="M.000008871 0H595.32V841.92H.000008871Z" clip-rule="evenodd"/>
+</clipPath>
+<mask id="mask_5">
+<g transform="matrix(.12072726,0,0,.12,62.424,788.28)">
+<image id="image_6" width="110" height="93" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAG4AAABdCAAAAABh3gwkAAAACXBIWXMAAA7EAAAO
+xAGVKw4bAAABIklEQVR4nO3XwRLCIAwEUP7/p/GgzkjYkE0K0zqze5MCr1gktTVF
+URRFUZS/T39HnLiHcYqiKHw6PKHG1qGHd6KRJx30OhAoLtIgZ5rQp2li9hgH3klu
+Hm8bGI4vUnZ5Dr9eB605313Ewb2c4YZtPz/KJcd/l7ZzyKGVZLSBAPd5nlvORdwR
+6/kPZsUlNcuhi6kG0oPjDnAtzwU/fJrDlxYtBa7dxTlXbudg+T3BoQJf1KjKuZMj
+atlvx6saUzq3cHzpvMZ9h8D1MVxB681ucZ9rZkSBM/Ixbt5nWS6jRW/lS+7a4tBu
+wTN+WtOcnb7AJTSPiw78Iuc9K/ta7Q18NIcGmFlCLq3BIyoqMJsWh/+k7OC8/sNE
+EUdriqIoiqIombwAzVfNa25cUXMAAAAASUVORK5CYII="/>
+</g>
+</mask>
+<clipPath id="clip_8">
+<path transform="matrix(1,0,0,-1,0,841.92)" d="M.000008871 0H595.32V841.92H.000008871Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_9">
+<path transform="matrix(1,0,0,-1,0,841.92)" d="M.000008871 0H595.32V841.92H.000008871Z" clip-rule="evenodd"/>
+</clipPath>
+<clipPath id="clip_10">
+<path transform="matrix(1,0,0,-1,0,841.92)" d="M.000008871 0H595.32V841.92H.000008871Z" clip-rule="evenodd"/>
+</clipPath>
+<path id="font_11_3" d=""/>
+<clipPath id="clip_12">
+<path transform="matrix(1,0,0,-1,0,841.92)" d="M.000008871 0H595.32V841.92H.000008871Z" clip-rule="evenodd"/>
+</clipPath>
+</defs>
+<g>
+<g clip-path="url(#clip_1)">
+<use data-text=" " xlink:href="#font_2_1" transform="matrix(12,0,0,-12,62.424,32.399965)" fill="#4c4d4f"/>
+</g>
+<g clip-path="url(#clip_3)">
+</g>
+<g clip-path="url(#clip_4)">
+<g mask="url(#mask_5)">
+<g transform="matrix(6.64,0,0,5.58,62.424,788.28)">
+<image id="image_7" width="2" height="2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAACXBIWXMAAA7EAAAO
+xAGVKw4bAAAAEElEQVR4nGPw8fUHIgYIBQAZYgOhI+L6+QAAAABJRU5ErkJggg=="/>
+</g>
+</g>
+</g>
+<g clip-path="url(#clip_8)">
+</g>
+<g clip-path="url(#clip_9)">
+</g>
+<g clip-path="url(#clip_10)">
+<use data-text=" " xlink:href="#font_11_3" transform="matrix(9,0,0,-9,83.784,797.16)" fill-opacity="0"/>
+</g>
+<g clip-path="url(#clip_12)">
+</g>
+<path transform="matrix(1,0,0,-1,0,841.92)" d="M61.6 41.51996H75.4V52.51996H61.6Z" fill="#ffffff"/>
+</g>
+</svg>
